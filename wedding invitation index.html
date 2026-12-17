@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>शुभ विवाह · रशुदेव ♥ धनेश्वरी</title>
+<meta name="claude:search" content="हिंदी में शाही भारतीय वेडिंग इनविटेशन वेबसाइट। 3D पुस्तक, उलटी गिनती, रस्मों के कार्ड, फोटो कहानी और मैप। मैरून और सुनहरा थीम, संपादन योग्य शादी का कार्ड।">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Rozha+One&display=swap" rel="stylesheet">
+<style id="css">
+:root{--mar:#6b0f1a;--mar2:#4a0a12;--gold:#d4a73c;--gold2:#f3d98b;--blush:#f7d7da;--cream:#fff6ec;--ink:#3b0a10;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--mar2);color:var(--cream);font-family:'Tiro Devanagari Hindi',Georgia,serif;overflow-x:hidden;text-align:center}
+h1,h2,h3{font-family:'Rozha One','Tiro Devanagari Hindi',Georgia,serif;font-weight:400;color:var(--gold2);margin:.3em 0}
+.garland{position:fixed;top:0;left:0;right:0;height:34px;z-index:20;pointer-events:none;background:radial-gradient(circle at 50% 40%,#ffb300 0 8px,#ff8f00 9px 13px,transparent 14px) 0 0/30px 34px repeat-x;filter:drop-shadow(0 3px 2px #0006)}
+.corner{position:fixed;font-size:46px;opacity:.55;z-index:5;pointer-events:none}
+.c1{left:-8px;top:34px}.c2{right:-8px;top:34px;transform:scaleX(-1)}.c3{left:-8px;bottom:-4px}.c4{right:-8px;bottom:-4px}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}
+.petal{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:var(--blush);opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+section{min-height:100vh;padding:70px 20px 50px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at top,#8a1624,var(--mar2) 70%)}
+section+section{border-top:2px solid #d4a73c44}
+.gold{color:var(--gold2)}.small{font-size:.9rem;opacity:.85}
+#cover{perspective:1200px}
+.book{position:relative;width:min(78vw,300px);height:min(108vw,420px);transform-style:preserve-3d;cursor:pointer;transition:transform 1.4s}
+.page{position:absolute;inset:0;background:var(--cream);border-radius:4px 10px 10px 4px;display:flex;align-items:center;justify-content:center;color:var(--mar);font-size:1.4rem}
+.front{position:absolute;inset:0;transform-origin:left;transition:transform 1.5s cubic-bezier(.6,0,.2,1);background:linear-gradient(135deg,#8a1624,var(--mar));border:3px solid var(--gold);border-radius:4px 12px 12px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 40px #000a;backface-visibility:hidden}
+.front:before{content:"";position:absolute;inset:10px;border:1px solid var(--gold);border-radius:6px}
+.book.open .front{transform:rotateY(-160deg)}.book.open{transform:translateX(30%)}
+.tap{margin-top:24px;font-size:.95rem;color:var(--gold2);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.gan{font-size:64px;filter:drop-shadow(0 0 8px var(--gold))}
+.arch{width:min(88vw,340px);padding:46px 20px 30px;border:2px solid var(--gold);border-radius:170px 170px 14px 14px;background:linear-gradient(#5b0c16,#3d0710);box-shadow:0 0 30px #d4a73c44 inset}
+.name{font-size:2.1rem;line-height:1.2}.amp{color:var(--blush);font-size:1.6rem}
+.par{font-size:.92rem;margin:6px 0 14px;opacity:.9}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}.reveal.in{opacity:1;transform:none}
+.scroll-wrap{width:min(90vw,340px)}
+.roll{height:26px;border-radius:13px;background:linear-gradient(var(--gold),#8a6a1c,var(--gold))}
+.paper{max-height:0;overflow:hidden;transition:max-height 1.2s ease;background:var(--cream);color:var(--ink);margin:0 14px}
+.paper.open{max-height:420px}.paper div{padding:22px 14px}.paper b{color:var(--mar);font-size:1.1rem}
+.tassel{margin-top:6px;touch-action:none;cursor:grab;user-select:none;transition:transform .3s}
+.tassel i{display:block;width:2px;height:40px;background:var(--gold);margin:0 auto}.tassel span{display:block;font-size:34px;line-height:1}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(92vw,360px);margin:14px 0}
+.cd div{border:1px solid var(--gold);border-radius:12px;padding:12px 0;background:#0003}
+.cd b{display:block;font-family:'Rozha One',serif;font-size:1.8rem;color:var(--gold2);font-weight:400}
+.btn{display:inline-block;background:linear-gradient(var(--gold2),var(--gold));color:var(--mar2);border:0;border-radius:30px;padding:12px 22px;font:inherit;font-size:1rem;text-decoration:none;margin:6px;cursor:pointer}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;width:100vw;padding:10px 12vw 20px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.card{flex:0 0 76vw;max-width:320px;scroll-snap-align:center;background:var(--cream);color:var(--ink);border-radius:16px;border:3px double var(--gold);padding:20px 16px;box-shadow:0 10px 25px #0008}
+.card h3{color:var(--mar)}.card p{margin:6px 0}
+.sw{display:inline-block;width:20px;height:20px;border-radius:50%;border:2px solid var(--gold);vertical-align:middle;margin-inline-start:6px}
+.ic{font-size:2.4rem}.hint{font-size:.8rem;opacity:.7}
+.ph{height:200px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:64px;margin-bottom:10px;border:2px solid var(--gold);background:linear-gradient(135deg,#f7d7da,#d4a73c) center/cover}
+.rec{width:min(90vw,340px);border:2px solid var(--gold);border-radius:16px;padding:26px 16px;background:linear-gradient(160deg,#8a1624,#4a0a12)}
+.map{width:min(92vw,360px);border-radius:16px;overflow:hidden;border:2px solid var(--gold);background:#f1e4cf;color:var(--ink)}
+.mp{height:170px;position:relative;background:linear-gradient(35deg,transparent 46%,#fff 47% 53%,transparent 54%),linear-gradient(-20deg,transparent 60%,#e8c98a 61% 65%,transparent 66%),radial-gradient(circle at 70% 30%,#c9dfb0 0 30px,transparent 31px),#efe0c4}
+.mp span{position:absolute;left:50%;top:50%;transform:translate(-50%,-80%);font-size:44px;animation:pulse 2s infinite}
+.map>div{padding:14px}
+.fab{position:fixed;right:14px;z-index:40;width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);background:var(--mar);color:var(--gold2);font-size:22px;cursor:pointer}
+#mus{bottom:calc(14px + env(safe-area-inset-bottom,0px))}#edb{bottom:calc(72px + env(safe-area-inset-bottom,0px));display:none}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--gold2);color:var(--mar2);padding:8px 16px;border-radius:20px;opacity:0;transition:.4s;z-index:60;pointer-events:none}
+#ed{position:fixed;inset:0;z-index:70;background:#2a0409f2;overflow-y:auto;display:none;text-align:left;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 90px}
+#ed.on{display:block}#ed h2{font-size:1.3rem}#ed h3{font-size:1.05rem;margin-top:22px}
+#ed label{display:block;font-size:.85rem;color:var(--gold2);margin:10px 0 3px}
+#ed input[type=text],#ed input[type=datetime-local]{width:100%;padding:10px;border-radius:8px;border:1px solid var(--gold);background:#fff6ec;color:#3b0a10;font:inherit;font-size:1rem}
+#ed input[type=file]{width:100%;font-size:.85rem;color:var(--cream)}
+.row{border:1px dashed #d4a73c88;border-radius:12px;padding:10px;margin:10px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--mar2);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;justify-content:center;border-top:1px solid var(--gold)}
+.btn.s{padding:8px 14px;font-size:.85rem}
+</style></head><body>
+<div id="app"></div>
+<script id="cfg" type="application/json">{"groom":"रशुदेव","groomPar":"श्री बलिराम धुबल और सरस्वती धुबल","bride":"धनेश्वरी","bridePar":"श्री सुरेन्द्र भोई राठौर और श्रीमती सुशीला भोई","when":"2024-04-14T21:15","dateText":"रविवार, 14 अप्रैल 2024","pheraTime":"रात 9:15 बजे","place1":"सुखापाली","address":"सावित्रीपुर, भगत देवरी, छत्तीसगढ़","recDate":"सोमवार, 15 अप्रैल 2024 · वधू प्रवेश के पश्चात","recPlace":"सावित्रीपुर, भगत देवरी","song":"","events":[{"icon":"🪔","title":"माता पूजन","date":"शनिवार, 13 अप्रैल","time":"सुबह 10:00 बजे","place":"भोई निवास","dress":"पारंपरिक पोशाक","color":""},{"icon":"🌿","title":"मेहंदी","date":"शनिवार, 13 अप्रैल","time":"शाम 4:00 बजे","place":"आंगन","dress":"हरे रंग के कपड़े","color":"#2e7d32"},{"icon":"🎶","title":"संगीत","date":"शनिवार, 13 अप्रैल","time":"शाम 7:30 बजे","place":"मंडप में","dress":"रंगीन/पारंपरिक परिधान","color":""},{"icon":"💛","title":"हल्दी","date":"रविवार, 14 अप्रैल","time":"सुबह 11:00 बजे","place":"आंगन में","dress":"पीले रंग के कपड़े","color":"#fbc02d"},{"icon":"🐎","title":"बारात और फेरे","date":"रविवार, 14 अप्रैल","time":"बारात शाम 7:00 · फेरे रात 9:15","place":"लेकसाइड मंडप","dress":"लाल और सुनहरा","color":"#b71c1c"},{"icon":"🏡","title":"वधू प्रवेश","date":"सोमवार, 15 अप्रैल 2024","time":"सुबह 9:00 बजे","place":"सावित्रीपुर","dress":"ब्लैक टाई और साड़ियां","color":"#111111"}],"story":[{"img":"","cap":"पहली मुलाकात","sub":"सुखापाली · 2020"},{"img":"","cap":"साथ का सफ़र","sub":"रायपुर · 2022"},{"img":"","cap":"सगाई का दिन","sub":"सावित्रीपुर · 2023"}]}</script>
+<script id="js">
+const $=id=>document.getElementById(id);
+const CFG=JSON.parse($('cfg').textContent);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||'')?c:'';
+const okimg=u=>/^(https:\/\/[^\s"'()<>\\]+|[\w\-\/.]+\.(jpe?g|png|webp|gif))$/i.test(u||'')?u:'';
+const okaud=u=>/^(https:\/\/[^\s"'()<>\\]+|[\w\-\/.]+\.(mp3|m4a|ogg|wav|aac))$/i.test(u||'')?u:'';
+function toast(t){const e=$('toast');e.textContent=t;e.style.opacity=1;setTimeout(()=>e.style.opacity=0,2200)}
+let T=0,io;
+$('app').innerHTML='<div class="garland"></div><div class="corner c1">🌸</div><div class="corner c2">🌸</div><div class="corner c3">🌺</div><div class="corner c4">🌺</div><div id="petals"></div><button class="fab" id="mus" aria-label="संगीत">♪</button><div id="toast"></div><div id="main"></div>';
+for(let i=0;i<14;i++){const p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'%';p.style.setProperty('--dx',(Math.random()*80-40)+'px');p.style.animationDuration=(8+Math.random()*8)+'s';p.style.animationDelay=(-Math.random()*12)+'s';$('petals').appendChild(p)}
+function R(){const C=CFG;T=new Date(C.when.replace(' ','T')+':00+05:30').getTime();
+const s=new Date(T).toISOString().replace(/[-:]|\.\d{3}/g,''),e=new Date(T+72e5).toISOString().replace(/[-:]|\.\d{3}/g,'');
+const cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(C.groom+' वेड्स '+C.bride)+'&dates='+s+'/'+e+'&location='+encodeURIComponent(C.place1);
+const ev=C.events.map(x=>`<div class="card"><div class="ic">${esc(x.icon)}</div><h3>${esc(x.title)}</h3><p>${esc(x.date)}</p><p>${esc(x.time)}</p><p>📍 ${esc(x.place)}</p><p>${esc(x.dress)}${okc(x.color)?`<span class="sw" style="background:${okc(x.color)}"></span>`:''}</p></div>`).join('');
+const st=C.story.map(x=>`<div class="card"><div class="ph" style="${okimg(x.img)?`background-image:url(${okimg(x.img)})`:''}">${okimg(x.img)?'':'📷'}</div><p><b>${esc(x.cap)}</b></p><p class="small">${esc(x.sub)}</p></div>`).join('');
+$('main').innerHTML=`<section id="cover"><div class="book" id="book"><div class="page">॥ ❁ ॥</div><div class="front"><div class="gan">🕉️</div><h1 style="font-size:1.9rem">शुभ विवाह</h1><div class="gold">श्री गणेशाय नमः</div></div></div><p class="tap" id="tap">पुस्तक को खोलने के लिए टैप करें</p></section>
+<section class="reveal"><h2>॥ शुभ विवाह ॥</h2><div class="arch"><div class="par">${esc(C.groomPar)} के पुत्र</div><div class="name">${esc(C.groom)}</div><div class="amp">❦ संग ❦</div><div class="name">${esc(C.bride)}</div><div class="par" style="margin-top:14px">${esc(C.bridePar)} की पुत्री</div><p class="gold">उनके विवाह में आपकी उपस्थिति की कामना करते हैं</p></div></section>
+<section class="reveal"><h2>तारीख नोट करें</h2><p class="small">लटकन को नीचे खींचें 👇</p><div class="scroll-wrap"><div class="roll"></div><div class="paper" id="paper"><div><b>${esc(C.dateText)}</b><p>फेरे · ${esc(C.pheraTime)}</p><p>${esc(C.place1)}</p><p>📍 ${esc(C.address)}</p></div></div><div class="roll"></div><div class="tassel" id="tassel"><i></i><span>🏵️</span></div></div></section>
+<section class="reveal"><h2>शुभ घड़ी की उलटी गिनती</h2><div class="cd"><div><b id="d">0</b>दिन</div><div><b id="h">0</b>घंटे</div><div><b id="m">0</b>मिनट</div><div><b id="s">0</b>सेकंड</div></div><p id="cdmsg" class="gold"></p><a class="btn" target="_blank" rel="noopener" href="${esc(cal)}">📅 कैलेंडर में जोड़ें</a></section>
+<section class="reveal"><h2>शादी की रस्में</h2><p class="hint">← स्वाइप करें →</p><div class="car">${ev}</div></section>
+<section class="reveal"><h2>हमारी कहानी</h2><p class="hint">← स्वाइप करें →</p><div class="car">${st}</div></section>
+<section class="reveal"><div class="rec"><div class="ic">✨</div><h2>भव्य स्वागत समारोह</h2><p>नवदंपति को आशीर्वाद देने पधारें</p><p class="gold">${esc(C.recDate)}</p><p>📍 ${esc(C.recPlace)}</p><p class="small">आपके स्नेह और आशीर्वाद की प्रतीक्षा में</p></div></section>
+<section class="reveal"><h2>कैसे पहुंचें</h2><div class="map"><div class="mp"><span>📍</span></div><div><b>${esc(C.address)}</b><p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(C.address)}">🧭 दिशा-निर्देश प्राप्त करें</a><button class="btn" id="copy">📋 पता कॉपी करें</button></p></div></div><h2 style="margin-top:36px">॥ धन्यवाद ॥</h2><p class="small">${esc(C.groom)} ♥ ${esc(C.bride)} और समस्त परिवार</p></section>`;
+$('book').onclick=()=>{$('book').classList.add('open');$('tap').style.display='none';setTimeout(()=>document.querySelectorAll('section')[1].scrollIntoView({behavior:'smooth'}),1500)};
+io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const t=$('tassel');let y0=null,dy=0;const op=()=>$('paper').classList.add('open');
+t.addEventListener('pointerdown',e=>{y0=e.clientY;t.setPointerCapture(e.pointerId);t.style.transition='none'});
+t.addEventListener('pointermove',e=>{if(y0===null)return;dy=Math.max(0,Math.min(70,e.clientY-y0));t.style.transform='translateY('+dy+'px)';if(dy>45)op()});
+t.addEventListener('pointerup',()=>{if(dy<5)op();y0=null;dy=0;t.style.transition='';t.style.transform=''});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(C.address);toast('पता कॉपी हो गया')}catch(e){toast(C.address)}};
+tick()}
+function tick(){let r=T-Date.now();const m=$('cdmsg');if(!m)return;m.textContent=r<=0?'शुभ विवाह संपन्न — आप सभी के आशीर्वाद के लिए आभार 🙏':'';if(r<0)r=0;
+$('d').textContent=Math.floor(r/864e5);$('h').textContent=Math.floor(r/36e5)%24;$('m').textContent=Math.floor(r/6e4)%60;$('s').textContent=Math.floor(r/1e3)%60}
+setInterval(tick,1000);
+// music: own song if uploaded, else synthesized shahnai
+let ac,on=false,timer,step=0,au=null;
+const S=[0,2,3,5,7,5,3,2,3,0,-2,0,3,5,7,8,7,5,3,2,0];
+function note(f,t,d){const o=ac.createOscillator(),g=ac.createGain(),b=ac.createBiquadFilter(),l=ac.createOscillator(),lg=ac.createGain();o.type='sawtooth';o.frequency.value=f;b.type='bandpass';b.frequency.value=1300;b.Q.value=1.4;l.frequency.value=5.5;lg.gain.value=f*.012;l.connect(lg).connect(o.frequency);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.08);g.gain.linearRampToValueAtTime(.1,t+d*.8);g.gain.linearRampToValueAtTime(0,t+d);o.connect(b).connect(g).connect(ac.destination);o.start(t);l.start(t);o.stop(t+d+.05);l.stop(t+d+.05)}
+function play(){const n=ac.currentTime+.05,s=S[step%S.length],d=step%4===3?1.1:.6;note(293.66*Math.pow(2,s/12),n,d);if(step%8===0)note(146.83,n,4);step++;timer=setTimeout(play,d*1000-40)}
+function stopM(){on=false;clearTimeout(timer);if(au)au.pause();$('mus').textContent='♪'}
+$('mus').onclick=()=>{if(on){stopM();return}on=true;$('mus').textContent='❚❚';const sg=okaud(CFG.song);
+if(sg){if(!au||au.dataset.k!==sg.slice(-40)){au=new Audio(sg);au.loop=true;au.dataset.k=sg.slice(-40)}au.play().catch(()=>{toast('गाना नहीं चल सका');stopM()})}
+else{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();play()}};
+const SHEET_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vR-gr84HZPQg32tbSYO46TFXHuIu5NSqOeN6Tyq8_43zPCR78Ltk_8Miy8Qt-13ZNEeUPrsEuJkKBe-/pub?output=csv";// यहाँ Google Sheet का published CSV लिंक डालें (README देखें)
+function csv(t){const rows=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;r.push(c);rows.push(r);r=[];c=''}else c+=ch}if(c||r.length){r.push(c);rows.push(r)}return rows}
+async function load(){if(!SHEET_URL)return;try{const res=await fetch(SHEET_URL+(SHEET_URL.includes('?')?'&':'?')+'t='+Date.now());if(!res.ok)return;const rows=csv(await res.text());const ev=[],st=[];
+for(const r of rows){const t=(r[0]||'').trim().toLowerCase(),v=i=>(r[i]||'').trim();
+if(t=='info'&&v(1)&&typeof CFG[v(1)]=='string'){CFG[v(1)]=v(2)}
+else if(t=='event'){ev.push({icon:v(1),title:v(2),date:v(3),time:v(4),place:v(5),dress:v(6),color:v(7)})}
+else if(t=='story'){st.push({img:v(1),cap:v(2),sub:v(3)})}}
+if(ev.length)CFG.events=ev;if(st.length)CFG.story=st;R()}catch(e){}}
+R();load();
+</script>
+</body></html>
